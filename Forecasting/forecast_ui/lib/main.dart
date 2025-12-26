@@ -220,7 +220,7 @@ class _WeatherHomeState extends State<WeatherHome> with SingleTickerProviderStat
                       scrollDirection: Axis.horizontal,
                       children: const [
                         SizedBox(width: 4),
-                        ForecastCard(day: 'Mon', icon: Icons.wb_sunny, temp: '30°'),
+                        ForecastCard(day: 'Mon', icon: Icons.wb_sunny, temp: '31°'),
                         SizedBox(width: 14),
                         ForecastCard(day: 'Tue', icon: Icons.cloud, temp: '26°'),
                         SizedBox(width: 14),
